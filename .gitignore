@@ -1,0 +1,16 @@
+# Datos locales de MongoDB: no deben versionarse
+data1/
+data2/
+data3/
+prueba_raft/
+*.wt
+WiredTiger*
+mongod.lock
+journal/
+diagnostic.data/
+_tmp/
+
+# Archivos temporales
+*.log
+.DS_Store
+Thumbs.db
